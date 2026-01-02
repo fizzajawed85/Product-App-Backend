@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 99.99,
+    "image": "http://localhost:3000/images/p1.avif"
+  },
+  {
+    "id": 2,
+    "name": "Smartwatch",
+    "price": 149.99,
+    "image": "http://localhost:3000/images/p2.webp"
+  },
+  {
+    "id": 3,
+    "name": "Gaming Mouse",
+    "price": 59.99,
+    "image": "http://localhost:3000/images/p3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Keyboard",
+    "price": 129.99,
+    "image": "http://localhost:3000/images/p4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Laptop Backpack",
+    "price": 79.99,
+    "image": "http://localhost:3000/images/p5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Bluetooth Speaker",
+    "price": 89.99,
+    "image": "http://localhost:3000/images/p6.avif"
+  },
+  {
+    "id": 7,
+    "name": "Wireless Charger",
+    "price": 39.99,
+    "image": "http://localhost:3000/images/p7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Smart Glasses",
+    "price": 199.99,
+    "image": "http://localhost:3000/images/p8.avif"
+  },
+  {
+    "id": 9,
+    "name": "Portable SSD 1TB",
+    "price": 129.99,
+    "image": "http://localhost:3000/images/p9.jpg"
+  }
+]
