@@ -1,20 +1,24 @@
 const express = require("express");
 const cors = require("cors");
 const path = require("path");
+const productRouter = require("./routes/productRouter");
 
 const app = express();
-const productRouter = require("./routes/productRouter");
 
 app.use(cors());
 app.use(express.json());
 
-// Serve static files from public folder
-app.use(express.static(path.join(__dirname, "public"))); 
+// Serve static files (images, etc.)
+app.use(express.static(path.join(process.cwd(), "public")));
+
+// Root route
+app.get("/", (req, res) => {
+  res.send("Backend is running! Use /product to fetch data.");
+});
 
 // Product API route
 app.use("/product", productRouter);
 
-const PORT = 3000;
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
-});
+// Vercel dynamically assigns port
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));

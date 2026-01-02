@@ -1,8 +1,10 @@
 const express = require("express");
 const fs = require("fs");
+const path = require("path");
 const router = express.Router();
 
-const filePath = "./products.json";
+// Use absolute path for Vercel
+const filePath = path.join(process.cwd(), "products.json");
 
 // Read products from file
 const readProducts = () => {
@@ -23,7 +25,7 @@ router.post("/", (req, res) => {
 
   const products = readProducts();
   const newProduct = {
-    id: products.length > 0 ? products[products.length - 1].id + 1 : 1, // auto-increment ID
+    id: products.length > 0 ? products[products.length - 1].id + 1 : 1,
     name,
     price,
     image
@@ -54,7 +56,7 @@ router.put("/:id", (req, res) => {
   const index = products.findIndex(p => p.id === parseInt(req.params.id));
   if (index === -1) return res.status(404).json({ error: "Product not found" });
 
-  products[index] = { id: products[index].id, name, price, image }; // update product
+  products[index] = { id: products[index].id, name, price, image };
   writeProducts(products);
 
   res.json(products[index]);
